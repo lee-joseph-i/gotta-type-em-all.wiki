@@ -22,18 +22,18 @@ This app should consist of a single screen with a game board, all other elements
 
 # Architecture and Technologies
 This project should be implemented with the following technologies:
-* JavaScript for game logic,
-* Canvas for rendering the game, sprites, and animations.
-* HTML and CSS to render and style the page.
-* Browserify to bundle js files.
-* Firebase to store leaderboard data.
+* `JavaScript` for game logic,
+* `Canvas` for rendering the game, sprites, and animations.
+* `HTML` and `CSS` to render and style the page.
+* `Browserify` to bundle js files.
+* `Firebase` to store leaderboard data.
 
 In addition to the entry file, the following scripts should be involved in this project:
-* game.js: this script will handle initializing the game and handling game logic.
-* pokemon.js: the Pokemon class, responsible for drawing Pokemon and their associated words.
-* trainer.js: the Trainer class, responsible for drawing a Pokemon trainer. Represents the player.
-* leaderboard.js: the Leaderboard class, responsible for drawing the leaderboard and displaying stats using Firebase.
-* Pokedex.js: dictionary that holds Pokemon objects. 
+* `game.js`: this script will handle initializing the game and handling game logic.
+* `pokemon.js`: the Pokemon class, responsible for drawing Pokemon and their associated words.
+* `trainer.js`: the Trainer class, responsible for drawing a Pokemon trainer. Represents the player.
+* `leaderboard.js`: the Leaderboard class, responsible for drawing the leaderboard and displaying stats using Firebase.
+* `Pokedex.js`: dictionary that holds Pokemon objects. 
 
 # Implementation Timeline
 **Day 1**: Setup all necessary Node modules, including getting webpack up. Write a basic entry file and the bare bones of all scripts outlined above. Learn how to use Google Firebase.
