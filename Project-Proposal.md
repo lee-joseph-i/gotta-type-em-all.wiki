@@ -2,6 +2,7 @@
 Gotta Type ‘em All is a twist on the original Typing of the Dead arcade game. In the classic game, the player’s objective is to stop zombies from reaching the player character by typing displayed words assigned to each zombie. Much of the game mechanics should be the same in Gotta Type ‘em All, however the theme should be catching Pokemon. There are two very simple rules for the player:
 * Type the words on each Pokemon before they reach their end destination (“escape”) and score points.
 * The game ends when a certain number of Pokemon escape.
+
 There are additional game designs that can be included as stretch goals, such as increased difficulty and bonus life. A comprehensive list will be outlined in the Functionality & MVP and Bonus Features sections.
 # Functionality & MVP
 In Gotta Type ‘em All , users should be able to:
