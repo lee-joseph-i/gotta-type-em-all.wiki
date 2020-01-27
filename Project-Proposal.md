@@ -34,17 +34,23 @@ In addition to the entry file, the following scripts should be involved in this 
 * Pokedex.js: dictionary that holds Pokemon objects. 
 
 # Implementation Timeline
-Day 1: Setup all necessary Node modules, including getting webpack up. Write a basic entry file and the bare bones of all scripts outlined above. Learn how to use Google Firebase.
-Day 2: Make a basic Firebase connection with leaderboard.js. Setup the Pokemon objects in Pokedex.js. 
-Day 3: Draw a canvas for the game. Create and render the buttons and modals that overlap the game canvas.
-Day 4: Get the game to render a single Pokemon, then with an associated word. Time permitted, continuously render Pokemon.
-Day 5: Get the game to render the Pokemon trainer. Create an input field for the user. Create the game logic to handle user input and detect for valid words. 
-Day 6: Handle game over logic and saving data to display and update the leaderboard. Style the frontend, making it polished and professional.
-Bonus features
+**Day 1**: Setup all necessary Node modules, including getting webpack up. Write a basic entry file and the bare bones of all scripts outlined above. Learn how to use Google Firebase.
+
+**Day 2**: Make a basic Firebase connection with leaderboard.js. Setup the Pokemon objects in Pokedex.js. 
+
+**Day 3**: Draw a canvas for the game. Create and render the buttons and modals that overlap the game canvas.
+
+**Day 4**: Get the game to render a single Pokemon, then with an associated word. Time permitted, continuously render Pokemon.
+
+**Day 5**: Get the game to render the Pokemon trainer. Create an input field for the user. Create the game logic to handle user input and detect for valid words. 
+
+**Day 6**: Handle game over logic and saving data to display and update the leaderboard. Style the frontend, making it polished and professional.
+
+### Bonus features
 There are several ways to improve game design and readability:
-Add animating sprites for moving objects (Pokemon and Trainer).
-Add animations and effects to “catch” and clear Pokemon.
-Add a “level” scheme, where the user progresses through stages of increasing difficulty.
-Add a WPM UI element.
-Add toggle-able background music.
+* Add animating sprites for moving objects (Pokemon and Trainer).
+* Add animations and effects to “catch” and clear Pokemon.
+* Add a “level” scheme, where the user progresses through stages of increasing difficulty.
+* Add a WPM UI element.
+* Add toggle-able background music.
 
