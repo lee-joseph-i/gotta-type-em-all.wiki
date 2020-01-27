@@ -17,7 +17,9 @@ In addition, this project should include:
 * A production README
 
 # Wireframes
+(Wireframe visual coming soon)
 This app should consist of a single screen with a game board, all other elements overlapping the game board as buttons. Selecting each button should open a modal. The About should describe the background and rules of the game, and include nav links to my Github, LinkedIn, and AngelList. There should be a text input intended for saving a username. The Play button should clear all overlapping elements and start the game on the existing game board. 
+
 # Architecture and Technologies
 This project should be implemented with the following technologies:
 * JavaScript for game logic,
@@ -46,7 +48,7 @@ In addition to the entry file, the following scripts should be involved in this 
 
 **Day 6**: Handle game over logic and saving data to display and update the leaderboard. Style the frontend, making it polished and professional.
 
-### Bonus features
+## Bonus features
 There are several ways to improve game design and readability:
 * Add animating sprites for moving objects (Pokemon and Trainer).
 * Add animations and effects to “catch” and clear Pokemon.
